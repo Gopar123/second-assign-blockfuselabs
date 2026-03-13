@@ -1,0 +1,27 @@
+.body-tracker{
+  background-color: rgb(202, 173, 173);
+  width: 1500px;
+  border: 15px solid rgb(5, 53, 5);
+  padding: 50px;
+  margin: 20px;
+}
+header{
+    background-color: rgb(84, 84, 181);
+    color: beige;
+    a{
+        color: aliceblue;
+    }
+    a:hover {
+        color: #e74c3c;
+        border-bottom: 2px solid #e74c3c;
+    }
+    a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+}
+body {
+    background-color: blanchedalmond;
+}
